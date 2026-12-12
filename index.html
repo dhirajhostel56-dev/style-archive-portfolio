@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f2eb">
+<meta name="description" content="A personal style archive: thirty looks, one style story.">
+<title>Thirty Looks — A Personal Style Story</title>
+<style>
+:root{--paper:#f5f2eb;--ink:#20201e;--muted:#77746d;--line:#d9d3c7;--gold:#ad8750;--white:#fffefa;--serif:Georgia,'Times New Roman',serif;--sans:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}.wrap{width:min(1180px,calc(100% - 56px));margin:auto}.topbar{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.brand{font-size:11px;letter-spacing:.19em;font-weight:750}.brand span{color:var(--gold)}.nav{display:flex;align-items:center;gap:34px;font-size:12px;color:#5e5b54}.nav a:hover{color:var(--gold)}.nav .download{border:1px solid #b7aa95;padding:11px 16px;color:var(--ink);transition:.2s}.nav .download:hover{background:var(--ink);color:white;border-color:var(--ink)}
+.hero{min-height:600px;padding:74px 0 82px;display:grid;grid-template-columns:1fr .86fr;gap:7%;align-items:center}.eyebrow{font-size:10px;letter-spacing:.21em;font-weight:750;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:12px}.eyebrow:before{content:'';width:28px;height:1px;background:var(--gold)}h1{font:clamp(54px,7.5vw,100px)/.93 var(--serif);letter-spacing:-.055em;font-weight:500;margin:28px 0 26px;max-width:670px}h1 em{font-weight:400;color:var(--gold)}.hero-copy{max-width:450px;color:#6e6a62;font-size:15px;line-height:1.8}.hero-actions{display:flex;align-items:center;gap:25px;margin-top:35px}.primary{display:inline-flex;align-items:center;gap:16px;background:var(--ink);color:var(--white);padding:15px 19px;font-size:11px;letter-spacing:.04em;transition:.2s}.primary:hover{background:var(--gold)}.text-link{font-size:11px;border-bottom:1px solid var(--gold);padding-bottom:5px}.hero-art{position:relative;max-width:440px;justify-self:end;width:100%;padding:20px 20px 44px;background:#e8e2d7}.hero-art img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;object-position:center 24%}.art-caption{position:absolute;bottom:17px;left:21px;right:21px;display:flex;justify-content:space-between;align-items:center;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:#5c574e}.art-caption strong{color:var(--ink);font-weight:600}.art-count{position:absolute;top:37px;right:-22px;background:var(--gold);color:white;padding:11px 14px;font-size:10px;letter-spacing:.1em}
+.introline{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:21px 0;margin:0 0 46px}.introline p{margin:0;font:19px var(--serif);color:#555149}.introline span{font-size:10px;letter-spacing:.13em;color:var(--muted);text-transform:uppercase}.section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:25px}.section-head h2{font:clamp(36px,5vw,55px)/1 var(--serif);font-weight:500;letter-spacing:-.04em;margin:0}.section-head p{font-size:11px;color:var(--muted);margin:0 0 5px}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:25px}.filter{border:1px solid var(--line);border-radius:30px;background:transparent;padding:10px 16px;font-size:10px;letter-spacing:.05em;cursor:pointer;transition:.2s}.filter:hover,.filter.active{background:var(--ink);color:white;border-color:var(--ink)}.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 22px}.card{cursor:pointer;min-width:0}.photo-wrap{position:relative;overflow:hidden;background:#e3ddd2;aspect-ratio:4/4.7}.photo-wrap img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .65s cubic-bezier(.2,.7,.2,1)}.card:hover .photo-wrap img{transform:scale(1.035)}.card-index{position:absolute;left:12px;top:12px;background:rgba(250,248,243,.92);padding:8px 10px;font-size:9px;letter-spacing:.1em}.zoom{position:absolute;right:12px;bottom:12px;width:34px;height:34px;border-radius:50%;background:rgba(250,248,243,.92);display:grid;place-items:center;font-size:17px;opacity:0;transform:translateY(5px);transition:.2s}.card:hover .zoom{opacity:1;transform:none}.card-meta{padding:14px 2px 0;display:flex;align-items:start;justify-content:space-between;gap:10px}.card-title{font:20px/1.15 var(--serif);margin:0}.card-sub{margin:6px 0 0;font-size:10px;color:var(--muted);letter-spacing:.025em}.card-tag{font-size:8px;text-transform:uppercase;letter-spacing:.13em;color:var(--gold);white-space:nowrap;padding-top:4px}.about{margin-top:112px;padding:70px 0 74px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:.65fr 1fr;gap:12%}.about h2{font:clamp(37px,5vw,58px)/1.02 var(--serif);font-weight:500;letter-spacing:-.04em;margin:16px 0}.about-copy{max-width:600px}.about-copy p{font:20px/1.6 var(--serif);color:#4e4a43;margin:4px 0 22px}.about-copy .small{font:12px/1.8 var(--sans);color:var(--muted);max-width:520px}.about-stats{display:flex;gap:38px;margin-top:30px}.stat strong{display:block;font:32px var(--serif);font-weight:500}.stat span{display:block;margin-top:4px;font-size:9px;text-transform:uppercase;letter-spacing:.13em;color:var(--muted)}.closing{padding:70px 0;text-align:center}.closing h2{font:clamp(38px,6vw,68px)/1 var(--serif);font-weight:500;letter-spacing:-.04em;margin:0 0 17px}.closing p{font-size:12px;color:var(--muted);margin:0 0 26px}.footer{border-top:1px solid var(--line);padding:22px 0 28px;display:flex;justify-content:space-between;gap:20px;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+/* Lightbox */
+.lightbox{position:fixed;inset:0;background:rgba(22,22,21,.94);z-index:10;display:none;align-items:center;justify-content:center;padding:28px}.lightbox.open{display:flex}.lightbox-inner{width:min(960px,100%);height:min(85vh,700px);display:grid;grid-template-columns:1fr .65fr;gap:40px;align-items:center;position:relative}.lightbox img{max-width:100%;max-height:100%;width:100%;height:100%;object-fit:contain}.lightbox-copy{color:#f6f2eb}.lightbox-copy .n{font-size:10px;letter-spacing:.16em;color:#c7a471}.lightbox-copy h3{font:clamp(30px,5vw,55px)/1.03 var(--serif);font-weight:400;margin:15px 0}.lightbox-copy p{font-size:13px;line-height:1.7;color:#c5c1b8}.lb-controls{display:flex;gap:9px;margin-top:30px}.lb-controls button,.lb-close{width:42px;height:42px;border:1px solid #777;background:transparent;color:white;cursor:pointer}.lb-close{position:absolute;right:0;top:0;font-size:22px}.lb-controls button:hover,.lb-close:hover{background:white;color:#222}.hidden{display:none!important}
+@media(max-width:760px){.wrap{width:min(100% - 34px,600px)}.topbar{height:66px}.nav{gap:15px}.nav a:nth-child(2){display:none}.nav .download{padding:9px 11px}.hero{padding:58px 0 55px;grid-template-columns:1fr;gap:38px;min-height:0}.hero-art{width:min(100%,390px);justify-self:center;margin-right:10px}.hero h1{font-size:clamp(55px,15vw,88px)}.hero-copy{font-size:14px}.introline{align-items:flex-start;gap:14px}.introline p{font-size:17px}.introline span{text-align:right;line-height:1.5}.section-head{align-items:start;gap:12px;flex-direction:column}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:25px 13px}.card-title{font-size:17px}.card-tag{font-size:7px}.card-meta{flex-direction:column;gap:2px}.zoom{opacity:1;transform:none}.about{margin-top:75px;padding:54px 0;grid-template-columns:1fr;gap:17px}.about-copy p{font-size:18px}.about-stats{gap:25px}.footer{flex-direction:column;gap:10px}.lightbox{padding:18px}.lightbox-inner{height:auto;max-height:90vh;grid-template-columns:1fr;gap:15px;align-content:center}.lightbox img{height:min(58vh,550px)}.lightbox-copy h3{font-size:32px;margin:8px 0}.lightbox-copy p{font-size:12px;margin:4px 0}.lb-controls{margin-top:12px}.lb-close{right:0;top:-10px}.lightbox-copy{padding-right:44px}}
+@media(max-width:390px){.gallery{grid-template-columns:1fr}.card-meta{flex-direction:row}.filters{gap:6px}.filter{padding:9px 12px}}
+</style>
+</head>
+<body>
+<header class="wrap topbar">
+  <a class="brand" href="#top" aria-label="Style archive home">STYLE <span>/</span> ARCHIVE</a>
+  <nav class="nav" aria-label="Main navigation"><a href="#looks">The looks</a><a href="#about">About</a><a class="download" href="personal-lookbook.pdf" download>Download lookbook ↗</a></nav>
+</header>
+<main id="top">
+  <section class="wrap hero">
+    <div>
+      <div class="eyebrow">A personal lookbook · 2026</div>
+      <h1>Thirty looks.<br><em>One style</em><br>story.</h1>
+      <p class="hero-copy">A visual wardrobe in thirty frames: considered tailoring, easy everyday layers, and a few moments that step beyond the ordinary.</p>
+      <div class="hero-actions"><a class="primary" href="#looks">Explore the looks <span aria-hidden="true">↘</span></a><a class="text-link" href="#about">About this archive</a></div>
+    </div>
+    <div class="hero-art"><img src="assets/look-02.jpg" alt="Burgundy pinstripe shirt with ivory trousers"><div class="art-count">01 — 30</div><div class="art-caption"><strong>Personal style edition</strong><span>2026</span></div></div>
+  </section>
+  <section class="wrap" id="looks">
+    <div class="introline"><p>Personal style, seen from thirty different angles.</p><span>30 frames&nbsp; · &nbsp;one evolving story</span></div>
+    <div class="section-head"><h2>The lookbook</h2><p>Tap a look to view it full size</p></div>
+    <div class="filters" role="group" aria-label="Filter looks">
+      <button class="filter active" data-filter="all">All looks <span>30</span></button>
+      <button class="filter" data-filter="tailored">Tailored</button>
+      <button class="filter" data-filter="casual">Casual</button>
+      <button class="filter" data-filter="layers">Layers</button>
+      <button class="filter" data-filter="traditional">Traditional</button>
+    </div>
+    <div class="gallery" id="gallery" aria-live="polite"></div>
+  </section>
+  <section class="wrap about" id="about">
+    <div><div class="eyebrow">The idea</div><h2>A wardrobe<br>in progress.</h2></div>
+    <div class="about-copy"><p>Thirty outfits. A mix of clean lines, thoughtful colour, and pieces made to feel like you.</p><p class="small">This lookbook is a personal style archive—an invitation to explore how one wardrobe can move between polished tailoring, relaxed essentials, and expressive layers. Each frame is one small part of the same story.</p><div class="about-stats"><div class="stat"><strong>30</strong><span>Looks</span></div><div class="stat"><strong>01</strong><span>Style story</span></div><div class="stat"><strong>’26</strong><span>Edition</span></div></div></div>
+  </section>
+  <section class="wrap closing"><div class="eyebrow" style="justify-content:center">Keep exploring</div><h2>Find your own<br>way to wear it.</h2><p>Browse all thirty looks in the complete personal lookbook.</p><a class="primary" href="personal-lookbook.pdf" download>Download the lookbook <span>↗</span></a></section>
+</main>
+<footer class="wrap footer"><span>Personal style edition · 2026</span><span>Thirty looks, one style story</span></footer>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Lookbook image viewer"><div class="lightbox-inner"><button class="lb-close" aria-label="Close viewer">×</button><img id="lightbox-img" src="" alt=""><div class="lightbox-copy"><div class="n" id="lightbox-n"></div><h3 id="lightbox-title"></h3><p id="lightbox-description"></p><div class="lb-controls"><button id="prev" aria-label="Previous look">←</button><button id="next" aria-label="Next look">→</button></div></div></div></div>
+<script>
+const looks=[
+ ['Burgundy pinstripe','A rich burgundy shirt paired with fluid ivory tailoring.','tailored'],
+ ['Power pinstripe','A double-breasted statement suit with a clean, modern finish.','tailored'],
+ ['Monochrome tailoring','Ivory stripes, a black knit, and polished evening lines.','tailored'],
+ ['Soft statement layers','A long open layer brings movement to a tonal base.','layers'],
+ ['Weekend outdoors','A dark checked shirt and easy trousers, out in the open air.','casual'],
+ ['Classic navy suit','A sharp navy suit with a crisp white shirt.','tailored'],
+ ['Denim, kept simple','A light denim jacket over a white tee and dark trousers.','casual'],
+ ['Field jacket','An olive layer over a dark knit, grounded by sand chinos.','layers'],
+ ['Warm minimalism','A camel-toned knit with dark trousers and clean lines.','casual'],
+ ['Green occasionwear','A deep green long jacket with a light, understated base.','traditional'],
+ ['Light in the city','A relaxed pale-blue shirt with soft ivory trousers.','casual'],
+ ['After dark','An all-black knit look with a quiet, confident silhouette.','tailored'],
+ ['City walk','A simple white tee and dark denim, framed by old stone.','casual'],
+ ['Grey suit, easy attitude','A modern grey suit worn with an open, relaxed shirt.','tailored'],
+ ['Summer texture','A light patterned shirt with relaxed dark-olive trousers.','casual'],
+ ['The green knit','A forest-green sweater over a white shirt with navy trousers.','layers'],
+ ['Modern layers','A dark jacket and knit over a simple monochrome base.','layers'],
+ ['Longline ivory','A long ivory layer brings a little drama to a light look.','traditional'],
+ ['Denim days','A denim jacket and jeans, balanced with a crisp white tee.','casual'],
+ ['Blue on blue','Soft blue layers with an easy, everyday feel.','casual'],
+ ['Brick and denim','A light jacket over a dark shirt, finished with denim.','casual'],
+ ['Burgundy evening','A deep burgundy jacket with sharp black tailoring.','tailored'],
+ ['Off-duty layers','A relaxed neutral jacket over a knit and easy denim.','layers'],
+ ['Rose in the courtyard','A muted rose longline look with relaxed ivory trousers.','traditional'],
+ ['Earth-tone utility','A tan jacket and dark base, finished with clean contrast.','layers'],
+ ['Quiet essentials','A soft blue tee with light trousers and a refined finish.','casual'],
+ ['Autumn check','A checked overshirt among the leaves, worn with dark denim.','layers'],
+ ['Navy and ivory','A dark tailored layer over a long ivory base.','traditional'],
+ ['The everyday blazer','A light blazer with a white tee and charcoal trousers.','tailored'],
+ ['Deep blue, after hours','A dark navy suit finished with a fine, understated shirt.','tailored']
+].map((x,i)=>({num:i+1,title:x[0],description:x[1],category:x[2],src:`assets/look-${String(i+2).padStart(2,'0')}.jpg`}));
+const categoryName={tailored:'Tailored',casual:'Casual',layers:'Layers',traditional:'Traditional'};
+const gallery=document.querySelector('#gallery');let activeLook=0;
+function render(filter='all'){gallery.innerHTML='';looks.filter(x=>filter==='all'||x.category===filter).forEach(x=>{const card=document.createElement('article');card.className='card';card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-label',`Open look ${x.num}: ${x.title}`);card.innerHTML=`<div class="photo-wrap"><img src="${x.src}" alt="Look ${String(x.num).padStart(2,'0')}: ${x.title}" loading="lazy"><span class="card-index">${String(x.num).padStart(2,'0')} / 30</span><span class="zoom" aria-hidden="true">↗</span></div><div class="card-meta"><div><h3 class="card-title">${x.title}</h3><p class="card-sub">${x.description}</p></div><span class="card-tag">${categoryName[x.category]}</span></div>`;card.addEventListener('click',()=>openLook(x.num-1));card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLook(x.num-1)}});gallery.appendChild(card)})}
+document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelector('.filter.active').classList.remove('active');b.classList.add('active');render(b.dataset.filter)}));
+const lb=document.querySelector('#lightbox'),lbImg=document.querySelector('#lightbox-img');function openLook(i){activeLook=(i+looks.length)%looks.length;const x=looks[activeLook];lbImg.src=x.src;lbImg.alt=`Look ${String(x.num).padStart(2,'0')}: ${x.title}`;document.querySelector('#lightbox-n').textContent=`LOOK ${String(x.num).padStart(2,'0')} / 30 · ${categoryName[x.category].toUpperCase()}`;document.querySelector('#lightbox-title').textContent=x.title;document.querySelector('#lightbox-description').textContent=x.description;lb.classList.add('open');document.body.style.overflow='hidden';document.querySelector('.lb-close').focus()}
+function closeLook(){lb.classList.remove('open');document.body.style.overflow=''}function step(d){openLook(activeLook+d)}document.querySelector('.lb-close').addEventListener('click',closeLook);document.querySelector('#prev').addEventListener('click',()=>step(-1));document.querySelector('#next').addEventListener('click',()=>step(1));lb.addEventListener('click',e=>{if(e.target===lb)closeLook()});document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')closeLook();if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});render();
+</script>
+</body>
+</html>
